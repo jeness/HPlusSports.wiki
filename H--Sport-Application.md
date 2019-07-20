@@ -1,4 +1,3 @@
-# H+ Sport Application
 Implement Model -> View -> Controller(MVC) architecture:
 1. View - JSP or HTML files
 2. Controller - servlet classes that intercept request and prepare response
